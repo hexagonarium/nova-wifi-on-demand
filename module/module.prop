@@ -1,0 +1,6 @@
+id=nova_scan_demand
+name=Nova Wi-Fi • On-demand scanning
+version=0.3-autostart
+versionCode=3
+author=Nova local
+description=Starts automatically after boot. Action toggles this session. Disable to stop and prevent startup.
